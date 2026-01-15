@@ -37,6 +37,7 @@
 | [[Join-Room-Flow]] | Alur guest bergabung ke room yang tersedia |
 | [[Full-Mesh-Flow]] | Pembentukan koneksi Full Mesh antar pemain |
 | [[Complete-Multiplayer-Flow]] | Alur lengkap sistem multiplayer dari awal sampai akhir |
+| [[Multiplayer-History-Format]] | Format JSON penyimpanan riwayat multiplayer (GUI eksklusif) |
 
 ---
 
