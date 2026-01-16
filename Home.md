@@ -1,6 +1,5 @@
-# 🚀 Rapid Texter GUI - Wiki
-
 <div align="center">
+# 🚀 Rapid Texter GUI - Wiki
 
 ![Rapid Texter GUI](https://img.shields.io/badge/Rapid_Texter-GUI-41CD52?style=for-the-badge)
 ![Qt](https://img.shields.io/badge/Qt-6.8-41CD52?style=for-the-badge&logo=qt&logoColor=white)
